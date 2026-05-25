@@ -5,8 +5,8 @@
   "description": "A visual simulator for understanding React rendering, state ownership, prop flow, component boundaries, and architecture decisions.",
   "type": "module",
   "scripts": {
-    "dev": "vite --host 0.0.0.0",
-    "build": "vite build",
+    "dev": "node init && vite --host 0.0.0.0",
+    "build": "node init && vite build",
     "preview": "vite preview --host 0.0.0.0",
     "lint": "eslint ."
   },
